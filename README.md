@@ -14,17 +14,15 @@ Buy or Wait is a financial advisor project designed to help users explore financ
 
 ### 1. Financial Advisor Dashboard
 
-![Financial Advisor Dashboard](financial-advisor-dashboard.webp)
+![Financial Advisor Dashboard](financial-advisor-dashboard.webp.png)
 
 ### 2. Buy-or-Wait Decision Result
 
-![Financial Advisor Result](financial-advisor-result.webp)
+![Financial Advisor Result](financial-advisor-result.webp.png)
 
 ## 🚀 Live Demo
 
-Try the application here:
-
-[Financial Advisor - Live Demo](https://buy-or-wait-agent-demo-jh83o4yzudodclxmt9a4az.streamlit.app/)
+[Try Financial Advisor Live Demo](https://buy-or-wait-agent-demo-jh83o4yzudodclxmt9a4az.streamlit.app/)
 
 This project was developed as a collaborative hackathon project.
 
