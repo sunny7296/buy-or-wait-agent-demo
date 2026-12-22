@@ -2,10 +2,11 @@
 
 An interactive financial decision-support project developed collaboratively during a college hackathon.
 
-## 🌐 Live Demo
+## 🚀 Live Demo
 
-[**Try Buy or Wait – Live App**](https://buy-or-wait-agent-demo-jh83o4yzudodclxmt9a4az.streamlit.app/)
+[![Open App](https://img.shields.io/badge/Live%20Demo-Open%20App-brightgreen?style=for-the-badge)](https://buy-or-wait-agent-demo-brucu39oabzzdujtweqnew.streamlit.app/)
 
+🔗 **Live Application:** https://buy-or-wait-agent-demo-brucu39oabzzdujtweqnew.streamlit.app/
 ## 📌 Project Overview
 
 Buy or Wait is a financial advisor project designed to help users explore financial decisions through an interactive application.
@@ -22,7 +23,9 @@ Buy or Wait is a financial advisor project designed to help users explore financ
 
 ## 🚀 Live Demo
 
-[Try Financial Advisor Live Demo](https://buy-or-wait-agent-demo-jh83o4yzudodclxmt9a4az.streamlit.app/)
+[![Open App](https://img.shields.io/badge/Live%20Demo-Open%20App-brightgreen?style=for-the-badge)](https://buy-or-wait-agent-demo-brucu39oabzzdujtweqnew.streamlit.app/)
+
+🔗 **Live Application:** https://buy-or-wait-agent-demo-brucu39oabzzdujtweqnew.streamlit.app/
 
 This project was developed as a collaborative hackathon project.
 
